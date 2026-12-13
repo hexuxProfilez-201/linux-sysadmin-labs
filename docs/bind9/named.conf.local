@@ -1,0 +1,5 @@
+include "/etc/bind/named.conf.ldap2zone";
+zone "hexuxprofilez.com" {
+    type master;
+    file "/etc/bind/db.hexuxprofilez.com";
+};
