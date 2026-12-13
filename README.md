@@ -38,19 +38,19 @@ Berikut adalah daftar layanan yang berhasil dikonfigurasi dan diuji fungsionalit
 ## 📸 Dokumentasi (Screenshots)
 
 ### 1. WordPress Dashboard
-![WordPress Dashboard](wp-dashboard.png)
+![WordPress Dashboard](https://github.com/user-attachments/assets/bd62715c-694a-4c8a-b584-3fb5ba6ab7fb)
 *Berhasil menginstal WordPress dan login ke dashboard admin.*
 
 ### 2. Apache Web Server
-![Apache Status](apache-status.png)
+![Apache Status](https://github.com/user-attachments/assets/fb380b6d-a79b-486c-ad83-4d77339af075)
 *Apache2 berjalan dengan status `active (running)` tanpa error.*
 
 ### 3. BIND9 DNS Server
-![BIND9 Dig Output](dns-dig.png)
+![BIND9 Dig Output](https://github.com/user-attachments/assets/dc266b05-7f99-4c8c-8880-ff7421591ba6")
 *Resolusi domain `hexuxprofilez.com` berhasil mengarah ke IP Server `192.168.57.20`.*
 
 ### 4. Samba File Server
-![Samba Share](samba-share.png)
+![Samba Share](https://github.com/user-attachments/assets/e7702739-4ed8-4a34-a492-7a28b83d3c5b)
 *Folder sharing `hexuxshare` berhasil diakses melalui jaringan.*
 ---
 
@@ -75,7 +75,7 @@ Berikut adalah daftar layanan yang berhasil dikonfigurasi dan diuji fungsionalit
 ## 👨‍💻 Connect with Me
 **Batin Abdillah Hanif (Hexux)** - *TKJ Student & Future Cloud Engineer*
 *   🌐 GitHub: [@hexuxProfilez-201](https://github.com/hexuxProfilez-201)
-*   📧 Email: *(isi email lu di sini)*
+*   📧 Email: *(hexux201@gmail.com)*
 *   🏫 Sekolah: SMKN 54 Jakarta
 ---
 
