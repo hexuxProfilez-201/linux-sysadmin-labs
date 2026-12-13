@@ -38,7 +38,7 @@ Berikut adalah daftar layanan yang berhasil dikonfigurasi dan diuji fungsionalit
 ## 📸 Dokumentasi (Screenshots)
 
 ### 1. WordPress Dashboard
-![WordPress Dashboard](wp-dashboard.png)
+![WordPress Dashboard](https://github.com/user-attachments/assets/75e19699-3d2e-4c53-a33b-09ed91494def)
 *Berhasil menginstal WordPress dan login ke dashboard admin.*
 
 ### 2. Apache Web Server
