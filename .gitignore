@@ -3,3 +3,9 @@ wp-content/uploads/
 wp-content/cache/
 wp-content/upgrade/
 *.log
+cookies.txt
+cookies.txt
+wp-admin/
+wp-includes/
+cookies.txt
+cookies.txt
