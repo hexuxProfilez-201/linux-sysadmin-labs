@@ -77,3 +77,17 @@ Berikut adalah daftar layanan yang berhasil dikonfigurasi dan diuji fungsionalit
 *   🌐 GitHub: [@hexuxProfilez-201](https://github.com/hexuxProfilez-201)
 *   📧 Email: *(hexux201@gmail.com)*
 *   🏫 Sekolah: SMKN 54 Jakarta
+  
+----
+
+## 📜 Sertifikasi & Pelatihan
+Berikut adalah daftar sertifikasi dan pelatihan yang telah saya selesaikan:
+
+*   **MikroTik Certified Network Associate (MTCNA)** - *MikroTik (2026)*
+*   **Workshop Cisco Superlab Network Access** - *Nixtrain (2026)*
+*   **Pelatihan Kompetensi TKJ** - *P4 Dinas Pendidikan Jakarta Pusat (2026)*
+*   **Berinovasi dengan AI (15 Jam Pembelajaran)** - *Plan Indonesia, Google.org, ADB (2026)*
+*   **Financial Literacy and Soft Skill (You RISE)** - *DBS Foundation & Plan Indonesia (2026)*
+*   **Uji Kemahiran Berbahasa Indonesia (UKBI)** - *Badan Pengembangan dan Pembinaan Bahasa (2026)*
+
+*(Lihat file gambar di repositori ini untuk dokumentasi sertifikat asli).*
