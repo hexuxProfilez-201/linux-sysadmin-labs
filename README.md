@@ -46,7 +46,7 @@ Berikut adalah daftar layanan yang berhasil dikonfigurasi dan diuji fungsionalit
 *Apache2 berjalan dengan status `active (running)` tanpa error.*
 
 ### 3. BIND9 DNS Server
-![BIND9 Dig Output](https://github.com/user-attachments/assets/dc266b05-7f99-4c8c-8880-ff7421591ba6")
+![BIND9 Dig Output](https://github.com/user-attachments/assets/dc266b05-7f99-4c8c-8880-ff7421591ba6)
 *Resolusi domain `hexuxprofilez.com` berhasil mengarah ke IP Server `192.168.57.20`.*
 
 ### 4. Samba File Server
