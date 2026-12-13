@@ -42,15 +42,15 @@ Berikut adalah daftar layanan yang berhasil dikonfigurasi dan diuji fungsionalit
 *Berhasil menginstal WordPress dan login ke dashboard admin.*
 
 ### 2. Apache Web Server
-![Apache Status](apache-status.png)
+![Apache Status](https://github.com/user-attachments/assets/ca13a34c-09d2-479c-948c-3caca90b3ac0)
 *Apache2 berjalan dengan status `active (running)` tanpa error.*
 
 ### 3. BIND9 DNS Server
-![BIND9 Dig Output](dns-dig.png)
+![BIND9 Dig Output](https://github.com/user-attachments/assets/fb754587-844d-4ff3-b1e0-4f6493e46ca7)
 *Resolusi domain `hexuxprofilez.com` berhasil mengarah ke IP Server `192.168.57.20`.*
 
 ### 4. Samba File Server
-![Samba Share](samba-share.png)
+![Samba Share](https://github.com/user-attachments/assets/21f9b4b8-2361-4ce5-a1f5-1a0e77ed2f9d)
 *Folder sharing `hexuxshare` berhasil diakses melalui jaringan.*
 ---
 
