@@ -75,5 +75,5 @@ Berikut adalah daftar layanan yang berhasil dikonfigurasi dan diuji fungsionalit
 ## 👨‍💻 Connect with Me
 **Batin Abdillah Hanif (Hexux)** - *TKJ Student & Future Cloud Engineer*
 *   🌐 GitHub: [@hexuxProfilez-201](https://github.com/hexuxProfilez-201)
-*   📧 Email: *(isi email lu di sini)*
+*   📧 Email: *(hexux201@gmail.com)*
 *   🏫 Sekolah: SMKN 54 Jakarta
